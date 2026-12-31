@@ -1,7 +1,7 @@
 {
-  "date": "20261231",
-  "dateText": "2026년 12월 31일",
-  "updatedAt": "2026-12-30T23:48:30.825Z",
+  "date": "20270101",
+  "dateText": "2027년 1월 1일",
+  "updatedAt": "2026-12-31T20:19:20.661Z",
   "trackRecord": {
     "window": 50,
     "sampleSize": 50,
@@ -11,56 +11,5 @@
   },
   "recommendedGameId": null,
   "games": [],
-  "postseason": {
-    "active": true,
-    "today": null,
-    "bracket": [
-      {
-        "round": "WC",
-        "roundName": "와일드카드 결정전",
-        "high": "LG",
-        "low": "OB",
-        "score": {
-          "LG": 1
-        },
-        "status": "done",
-        "winner": "LG"
-      },
-      {
-        "round": "준PO",
-        "roundName": "준플레이오프",
-        "high": "HT",
-        "low": "LG",
-        "score": {
-          "HT": 3
-        },
-        "status": "done",
-        "winner": "HT"
-      },
-      {
-        "round": "PO",
-        "roundName": "플레이오프",
-        "high": "KT",
-        "low": "HT",
-        "score": {
-          "HT": 2,
-          "SS": 3
-        },
-        "status": "active",
-        "winner": null
-      },
-      {
-        "round": "KS",
-        "roundName": "한국시리즈",
-        "high": "SS",
-        "low": null,
-        "score": {
-          "KT": 1,
-          "SS": 4
-        },
-        "status": "upcoming",
-        "winner": null
-      }
-    ]
-  }
+  "postseason": null
 }
